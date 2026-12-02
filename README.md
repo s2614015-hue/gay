@@ -1,1 +1,1 @@
-GAY LIKE ISAAC
+isaac is gay
