@@ -1,1 +1,1 @@
-isaac is gay
+ISAAC IS GAY
